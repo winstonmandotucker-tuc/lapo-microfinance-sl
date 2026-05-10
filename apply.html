@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply - LAPO Microfinance Bank</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- =========================
+     HEADER
+========================= -->
+<header class="header">
+
+    <div class="container nav-container">
+
+        <h1 class="logo">LAPO Microfinance</h1>
+
+        <nav class="nav">
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="apply.html" class="active">Apply</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+
+        </nav>
+
+        <!-- MOBILE MENU -->
+        <div class="menu-toggle" id="menu-toggle">
+            ☰
+        </div>
+
+    </div>
+
+</header>
+
+<!-- =========================
+     HERO SECTION
+========================= -->
+<section class="about-hero">
+
+    <div class="container">
+
+        <h1>Apply for Financial Support</h1>
+
+        <p>
+            Begin your journey toward financial growth with LAPO Microfinance Bank.
+            Fast, secure, and customer-focused banking solutions designed for
+            individuals, entrepreneurs, farmers, and small businesses.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     INTRO SECTION
+========================= -->
+<section class="about-section">
+
+    <div class="container">
+
+        <h2>Loan & Account Application</h2>
+
+        <p>
+            LAPO Microfinance Bank provides accessible financial services
+            tailored to help customers achieve personal, business, and
+            financial goals. Complete the application form below and
+            our team will review your request promptly.
+        </p>
+
+        <p>
+            Whether you are applying for a business loan, agricultural support,
+            savings account, or MSME financing, we are committed to supporting
+            your growth with reliable and innovative financial solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     APPLICATION FORM
+========================= -->
+<section class="loan-section">
+
+    <div class="container">
+
+        <form class="loan-form">
+
+            <!-- PERSONAL DETAILS -->
+            <h2 style="color:#0a5f38;">Personal Information</h2>
+
+            <input type="text" placeholder="Full Name" required>
+
+            <input type="date" required>
+
+            <select required>
+                <option value="">Select Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+
+            <input type="text" placeholder="National ID / Passport Number" required>
+
+            <input type="tel" placeholder="Phone Number" required>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="text" placeholder="Residential Address" required>
+
+            <input type="text" placeholder="City / District" required>
+
+
+            <!-- EMPLOYMENT DETAILS -->
+            <h2 style="color:#0a5f38; margin-top:20px;">
+                Employment & Business Information
+            </h2>
+
+            <select required>
+                <option value="">Employment Status</option>
+                <option>Employed</option>
+                <option>Self-Employed</option>
+                <option>Business Owner</option>
+                <option>Farmer</option>
+                <option>Student</option>
+            </select>
+
+            <input type="text" placeholder="Employer / Business Name">
+
+            <input type="number" placeholder="Monthly Income (Le)" required>
+
+            <select required>
+                <option value="">Primary Source of Income</option>
+                <option>Salary</option>
+                <option>Business</option>
+                <option>Agriculture</option>
+                <option>Freelance</option>
+                <option>Other</option>
+            </select>
+
+
+            <!-- PRODUCT TYPE -->
+            <h2 style="color:#0a5f38; margin-top:20px;">
+                Select Financial Product
+            </h2>
+
+            <select required>
+                <option value="">Choose Product Type</option>
+
+                <option>MSME Loan</option>
+                <option>Regular Loan</option>
+                <option>Agricultural Loan</option>
+                <option>Personal Loan</option>
+
+                <option>Xpress Savings Account</option>
+                <option>Fixed Deposit Account</option>
+                <option>My Pikin & I Savings Account</option>
+
+                <option>Digital Banking Registration</option>
+                <option>PoS Terminal Request</option>
+            </select>
+
+            <input type="number" placeholder="Requested Amount (Le)">
+
+            <select required>
+                <option value="">Repayment Duration</option>
+                <option>3 Months</option>
+                <option>6 Months</option>
+                <option>12 Months</option>
+                <option>18 Months</option>
+                <option>24 Months</option>
+            </select>
+
+            <textarea 
+                placeholder="Purpose of Application / Loan Request"
+                rows="6"
+                required>
+            </textarea>
+
+
+            <!-- FINANCIAL DETAILS -->
+            <h2 style="color:#0a5f38; margin-top:20px;">
+                Financial Information
+            </h2>
+
+            <input type="number" placeholder="Existing Loan Obligations (Le)">
+
+            <input type="number" placeholder="Estimated Monthly Expenses (Le)">
+
+            <input type="text" placeholder="Preferred Branch Location">
+
+
+            <!-- GUARANTOR -->
+            <h2 style="color:#0a5f38; margin-top:20px;">
+                Guarantor Information
+            </h2>
+
+            <input type="text" placeholder="Guarantor Full Name" required>
+
+            <input type="tel" placeholder="Guarantor Phone Number" required>
+
+            <input type="text" placeholder="Relationship to Applicant" required>
+
+            <input type="text" placeholder="Guarantor Address" required>
+
+
+            <!-- DECLARATION -->
+            <h2 style="color:#0a5f38; margin-top:20px;">
+                Declaration
+            </h2>
+
+            <label style="font-size:14px;">
+
+                <input type="checkbox" required>
+
+                I confirm that the information provided is accurate
+                and complete. I agree to the terms, policies,
+                and verification procedures of LAPO Microfinance Bank.
+
+            </label>
+
+            <button type="submit" class="btn">
+                Submit Application
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     WHY APPLY WITH US
+========================= -->
+<section class="services">
+
+    <div class="container">
+
+        <h2 class="section-title">
+            Why Choose LAPO MfB?
+        </h2>
+
+        <div class="service-grid">
+
+            <div class="card">
+                <h3>Fast Processing</h3>
+
+                <p>
+                    Enjoy quick and simplified application processing
+                    designed to reduce delays and improve customer experience.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Flexible Repayment</h3>
+
+                <p>
+                    Repayment plans are tailored to match your income flow
+                    and financial capability.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Trusted Financial Institution</h3>
+
+                <p>
+                    With years of financial inclusion experience,
+                    LAPO MfB remains committed to empowering lives
+                    and supporting businesses.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Secure Banking</h3>
+
+                <p>
+                    Your financial information and transactions
+                    are protected through secure banking systems
+                    and reliable customer support.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     CTA SECTION
+========================= -->
+<section class="cta">
+
+    <div class="container">
+
+        <h2>Need Assistance With Your Application?</h2>
+
+        <p>
+            Our support team is available to guide you through
+            every step of the process.
+        </p>
+
+        <a href="contact.html" class="btn">
+            Contact Support
+        </a>
+
+    </div>
+
+</section>
+
+<!-- =========================
+     FOOTER
+========================= -->
+<footer class="footer">
+
+    <div class="container">
+
+        <p>
+            © 2026 LAPO Microfinance Bank Sierra Leone.
+            All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- =========================
+     MOBILE MENU SCRIPT
+========================= -->
+<script>
+
+const toggle = document.getElementById('menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+toggle.addEventListener('click', () => {
+    navLinks.classList.toggle('active');
+});
+
+</script>
+
+</body>
+</html>
